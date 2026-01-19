@@ -29,9 +29,38 @@
 		4D42E08B2F1DB0E90074E12F /* EmotionalCompanionAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EmotionalCompanionAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		4D42E0A22F1DB39A0074E12F /* Exceptions for "EmotionalCompanionApp" folder in "EmotionalCompanionAppTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"Emotional comapnionapp.zip",
+			);
+			target = 4D42E0802F1DB0E80074E12F /* EmotionalCompanionAppTests */;
+		};
+		4D42E0A32F1DB39A0074E12F /* Exceptions for "EmotionalCompanionApp" folder in "EmotionalCompanionAppUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"Emotional comapnionapp.zip",
+			);
+			target = 4D42E08A2F1DB0E90074E12F /* EmotionalCompanionAppUITests */;
+		};
+		4D42E0D52F1DC5A40074E12F /* Exceptions for "EmotionalCompanionApp" folder in "EmotionalCompanionApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 4D42E0732F1DB0E70074E12F /* EmotionalCompanionApp */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		4D42E0762F1DB0E70074E12F /* EmotionalCompanionApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				4D42E0D52F1DC5A40074E12F /* Exceptions for "EmotionalCompanionApp" folder in "EmotionalCompanionApp" target */,
+				4D42E0A22F1DB39A0074E12F /* Exceptions for "EmotionalCompanionApp" folder in "EmotionalCompanionAppTests" target */,
+				4D42E0A32F1DB39A0074E12F /* Exceptions for "EmotionalCompanionApp" folder in "EmotionalCompanionAppUITests" target */,
+			);
 			path = EmotionalCompanionApp;
 			sourceTree = "<group>";
 		};
@@ -393,10 +422,12 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = EmotionalCompanionApp/EmotionalCompanionApp.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = EmotionalCompanionApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -424,10 +455,12 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = EmotionalCompanionApp/EmotionalCompanionApp.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = EmotionalCompanionApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
